@@ -1,6 +1,4 @@
 Library Management System (C++ + Python + PHP + MySQL)
-Português
-Sobre o projeto
 
 Este projeto foi originalmente desenvolvido como parte da disciplina Advanced Programming Skills, durante o curso de Diploma of Information Technology na Academy of Interactive Technology (AIT), em Sydney.
 
@@ -72,7 +70,6 @@ Testes
 g++ tests/test_book_flow.cpp Bookclass.cpp -o test.exe
 ./test.exe
 
-English
 About the project
 
 This project was originally developed as part of the Advanced Programming Skills course during the Diploma of Information Technology at the Academy of Interactive Technology (AIT), Sydney.
