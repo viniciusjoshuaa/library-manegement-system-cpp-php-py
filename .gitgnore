@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+*.exe
+*.o
+.vscode/
+data/books_import.csv

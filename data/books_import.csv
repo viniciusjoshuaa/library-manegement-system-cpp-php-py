@@ -1,0 +1,6 @@
+titulo;autor;isbn;data_adicao;estoque
+The Silmarillion;J.R.R. Tolkien;20002;02/02/2021;5
+The Hobbit;J.R.R. Tolkien;20001;01/01/2020;4
+Introduction to Algorithms;Thomas H. Cormen;20005;05/05/2024;3
+Design Patterns;Erich Gamma;20004;04/04/2023;2
+Clean Code;Robert C. Martin;20003;03/03/2022;4
